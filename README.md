@@ -10,6 +10,14 @@
 
 A one-page A4 resume for UX researchers, user researchers and product research professionals in India. It lists research methods in a single row and shows each study as a short problem and finding, with the sample size and the decision it changed. Charcoal text, a thin marigold mark on the dates, a clean sans for headings and a book serif for the text, no photo, and it reads well in applicant tracking systems and in black and white.
 
+## Who this is for
+
+A one-page A4 resume for UX researchers, user researchers and product research professionals in India.
+
+## Keywords
+
+Insight resume template, Insight resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
